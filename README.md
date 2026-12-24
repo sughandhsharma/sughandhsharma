@@ -73,6 +73,15 @@ SELECT one_focus FROM sughandh;
 </div>
 
 <!-- PROJECTS:START -->
+## `SELECT * FROM projects;`
+
+<div align="center">
+
+<a href="https://github.com/sughandhsharma/passbook"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-passbook-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-passbook-light.svg"><img src="assets/card-passbook-dark.svg" width="420" alt="passbook"></picture></a>
+<a href="https://github.com/sughandhsharma/leetcode-solutions"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-leetcode-solutions-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-leetcode-solutions-light.svg"><img src="assets/card-leetcode-solutions-dark.svg" width="420" alt="leetcode-solutions"></picture></a>
+<a href="https://github.com/sughandhsharma/youtube-etl-pipeline"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-youtube-etl-pipeline-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-youtube-etl-pipeline-light.svg"><img src="assets/card-youtube-etl-pipeline-dark.svg" width="420" alt="youtube-etl-pipeline"></picture></a>
+
+</div>
 <!-- PROJECTS:END -->
 
 ---
