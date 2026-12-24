@@ -47,6 +47,8 @@ SELECT one_focus FROM sughandh;
 
 <div align="center">
 
+<img src="assets/bars3d.svg" width="420" alt="rotating 3D bar chart">
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-stats-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/card-stats-light.svg">
