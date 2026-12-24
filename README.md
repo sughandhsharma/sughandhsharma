@@ -1,25 +1,78 @@
-# Hi, I'm Sughandh Kumar Sharma! 👋
+<div align="center">
 
-### 📊 A Data Analyst with a Developer's Mindset
-I am a B.Sc. (Hons) Research student specializing in **Data Analysis** and **Backend Automation**. I don't just analyze data; I write the code to fetch, clean, and visualize it automatically.
+<img src="assets/portrait.svg" width="300" alt="Sughandh Sharma as a dot portrait">
 
-- 🔭 I’m currently working on: **End-to-End YouTube Data Analytics Pipeline**
-- 🎓 **Top Grades:** 'Outstanding' (O) in Backend Dev | 'A' in IT Skills & Data Analysis
-- ⚡ **Superpower:** I can automate Excel tasks using Python.
+<br>
 
-### 🛠️ Tech Stack
-| Domain | Tools |
-| :--- | :--- |
-| **Analysis** | Python (Pandas, NumPy), SQL, Excel |
-| **Visualization** | Power BI, Matplotlib, Seaborn |
-| **Automation** | Selenium, BeautifulSoup, Airflow |
-| **Backend** | FastAPI, Flask, AWS S3 |
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2600&pause=900&color=F2B705&center=true&vCenter=true&width=560&lines=Sughandh+Sharma;Aspiring+Data+Analyst;Builder+from+Delhi" alt="Sughandh Sharma, aspiring data analyst">
 
-### 📈 Top Projects
-**1. [Automated YouTube Data Pipeline](https://github.com/sughandhsharma/youtube-etl-pipeline)**
-* *What:* Fetches video stats via API, cleans data with Pandas, stores in AWS S3.
-* *Tech:* Python, AWS, SQL.
+<br>
 
+<a href="https://www.linkedin.com/in/sughandhsharma"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="mailto:sughandhsharma9@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 
+<br>
 
-[Connect on LinkedIn](https://www.linkedin.com/in/sughandhsharma/) 💼
+<img src="https://komarev.com/ghpvc/?username=sughandhsharma&color=f2b705&label=profile+views" alt="profile views">
+
+</div>
+
+---
+
+## `SELECT * FROM me;`
+
+Hi, I'm **Sughandh**. I'm a final-year B.Sc. (Physical Sciences with Computer Science) student at Keshav Mahavidyalaya, University of Delhi, working towards a career in data analytics.
+
+- Building **Hando**, a peer-to-peer marketplace (in development)
+- Studying **machine learning** and **social network analysis**
+- Completed a **data analyst course** from Tutedude
+
+**Fun fact**, as a query:
+
+```sql
+SELECT one_focus FROM sughandh;
+-- ERROR: subquery returns more than one row
+-- HINT: final-year degree, data analytics and several ventures, all running at once
+```
+
+## `SELECT tool FROM stack;`
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=py,firebase,vercel,git,github" alt="Python, Firebase, Vercel, Git, GitHub">
+
+</div>
+
+## `SELECT * FROM activity;`
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-stats-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/card-stats-light.svg">
+  <img src="assets/card-stats-dark.svg" width="480" alt="GitHub statistics">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/radar-langs-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/radar-langs-light.svg">
+  <img src="assets/radar-langs-dark.svg" width="420" alt="languages in my repositories">
+</picture>
+
+<img src="assets/metrics.isocalendar.svg" width="90%" alt="contribution calendar">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sughandhsharma/sughandhsharma/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sughandhsharma/sughandhsharma/output/snake.svg">
+  <img src="https://raw.githubusercontent.com/sughandhsharma/sughandhsharma/output/snake-dark.svg" width="100%" alt="snake eating the contribution graph">
+</picture>
+
+<img src="assets/metrics.achievements.svg" width="90%" alt="achievements">
+
+</div>
+
+<!-- PROJECTS:START -->
+<!-- PROJECTS:END -->
+
+---
+
+<sub>Generator scripts adapted from <a href="https://github.com/gargibhardwaj24">Gargi Bhardwaj</a>.</sub>
