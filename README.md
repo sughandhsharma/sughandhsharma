@@ -2,11 +2,11 @@
 
 <img src="assets/portrait.svg" width="300" alt="Sughandh Sharma as a dot portrait">
 
-<br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2600&pause=900&color=FFFFFF&center=true&vCenter=true&width=560&lines=Sughandh+Sharma;Aspiring+Data+Analyst;Builder+from+Delhi">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2600&pause=900&color=1F2328&center=true&vCenter=true&width=560&lines=Sughandh+Sharma;Aspiring+Data+Analyst;Builder+from+Delhi" alt="Sughandh Sharma, aspiring data analyst">
+</picture>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2600&pause=900&color=F2B705&center=true&vCenter=true&width=560&lines=Sughandh+Sharma;Aspiring+Data+Analyst;Builder+from+Delhi" alt="Sughandh Sharma, aspiring data analyst">
-
-<br>
 
 <a href="https://www.linkedin.com/in/sughandhsharma"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="mailto:sughandhsharma9@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
@@ -86,4 +86,3 @@ SELECT one_focus FROM sughandh;
 
 ---
 
-<sub>Generator scripts adapted from <a href="https://github.com/gargibhardwaj24">Gargi Bhardwaj</a>.</sub>
