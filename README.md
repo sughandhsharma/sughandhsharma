@@ -68,8 +68,6 @@ SELECT one_focus FROM sughandh;
   <img src="https://raw.githubusercontent.com/sughandhsharma/sughandhsharma/output/snake-dark.svg" width="100%" alt="snake eating the contribution graph">
 </picture>
 
-<img src="assets/metrics.achievements.svg" width="90%" alt="achievements">
-
 </div>
 
 <!-- PROJECTS:START -->
